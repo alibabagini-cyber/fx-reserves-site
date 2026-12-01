@@ -1,6 +1,6 @@
 {
  "period": "2026-09",
- "generated_at": "2026-11-30T09:10:09",
+ "generated_at": "2026-12-01T09:10:09",
  "note": "as_of<period 인 국가는 지연 보고(직전 월 값). 금은 시장가치(IMF 템플릿) — 한국은 장부가 보고.",
  "rows": [
   {
@@ -174,16 +174,6 @@
    "rank": 17
   },
   {
-   "iso3": "USA",
-   "name": "미국",
-   "usd_bn": 252.7,
-   "usd_exact": 252.7081,
-   "as_of": "2026-07",
-   "gold_usd_bn": 11.0,
-   "source": "IMF IRFCL",
-   "rank": 18
-  },
-  {
    "iso3": "ISR",
    "name": "이스라엘",
    "usd_bn": 236.7,
@@ -191,7 +181,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 0.0,
    "source": "IMF IRFCL",
-   "rank": 19
+   "rank": 18
   },
   {
    "iso3": "CZE",
@@ -201,7 +191,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 11.7,
    "source": "IMF IRFCL",
-   "rank": 20
+   "rank": 19
   },
   {
    "iso3": "TUR",
@@ -211,7 +201,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 107.1,
    "source": "IMF IRFCL",
-   "rank": 21
+   "rank": 20
   },
   {
    "iso3": "IDN",
@@ -221,7 +211,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 11.7,
    "source": "IMF IRFCL",
-   "rank": 22
+   "rank": 21
   },
   {
    "iso3": "MYS",
@@ -231,7 +221,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 6.0,
    "source": "IMF IRFCL",
-   "rank": 23
+   "rank": 22
   },
   {
    "iso3": "ESP",
@@ -241,7 +231,7 @@
    "as_of": "2026-08",
    "gold_usd_bn": 40.4,
    "source": "IMF IRFCL",
-   "rank": 24
+   "rank": 23
   },
   {
    "iso3": "CAN",
@@ -251,7 +241,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 0.0,
    "source": "IMF IRFCL",
-   "rank": 25
+   "rank": 24
   },
   {
    "iso3": "NLD",
@@ -261,7 +251,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 82.5,
    "source": "IMF IRFCL",
-   "rank": 26
+   "rank": 25
   },
   {
    "iso3": "DNK",
@@ -271,7 +261,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 8.9,
    "source": "IMF IRFCL",
-   "rank": 27
+   "rank": 26
   },
   {
    "iso3": "PHL",
@@ -281,7 +271,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 17.8,
    "source": "IMF IRFCL",
-   "rank": 28
+   "rank": 27
   },
   {
    "iso3": "PER",
@@ -291,7 +281,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 4.6,
    "source": "IMF IRFCL",
-   "rank": 29
+   "rank": 28
   },
   {
    "iso3": "ROU",
@@ -301,7 +291,7 @@
    "as_of": "2026-08",
    "gold_usd_bn": 14.8,
    "source": "IMF IRFCL",
-   "rank": 30
+   "rank": 29
   },
   {
    "iso3": "NOR",
@@ -311,7 +301,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 0.0,
    "source": "IMF IRFCL",
-   "rank": 31
+   "rank": 30
   },
   {
    "iso3": "AUS",
@@ -321,7 +311,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 10.7,
    "source": "IMF IRFCL",
-   "rank": 32
+   "rank": 31
   },
   {
    "iso3": "ZAF",
@@ -331,7 +321,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 16.9,
    "source": "IMF IRFCL",
-   "rank": 33
+   "rank": 32
   },
   {
    "iso3": "SWE",
@@ -341,7 +331,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 16.8,
    "source": "IMF IRFCL",
-   "rank": 34
+   "rank": 33
   },
   {
    "iso3": "HUN",
@@ -351,17 +341,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 14.8,
    "source": "IMF IRFCL",
-   "rank": 35
-  },
-  {
-   "iso3": "COL",
-   "name": "콜롬비아",
-   "usd_bn": 66.4,
-   "usd_exact": 66.3943,
-   "as_of": "2026-07",
-   "gold_usd_bn": 0.6,
-   "source": "IMF IRFCL",
-   "rank": 36
+   "rank": 34
   },
   {
    "iso3": "BEL",
@@ -371,7 +351,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 30.6,
    "source": "IMF IRFCL",
-   "rank": 37
+   "rank": 35
   },
   {
    "iso3": "CHL",
@@ -381,7 +361,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 1.4,
    "source": "IMF IRFCL",
-   "rank": 38
+   "rank": 36
   },
   {
    "iso3": "ARG",
@@ -391,7 +371,7 @@
    "as_of": "2026-09",
    "gold_usd_bn": 8.2,
    "source": "IMF IRFCL",
-   "rank": 39
+   "rank": 37
   }
  ]
 }
