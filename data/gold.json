@@ -1,7 +1,7 @@
 {
  "period": "2026-09",
  "market_px_usd_oz": 4189,
- "n_market_reporters": 28,
+ "n_market_reporters": 29,
  "rows": [
   {
    "iso3": "ITA",
@@ -381,6 +381,19 @@
    "gold_rank": 29
   },
   {
+   "iso3": "COL",
+   "name": "콜롬비아",
+   "gold_usd_bn": 0.6,
+   "tonnes": 4.7,
+   "implied_px": 4139,
+   "total": 66.6,
+   "book_value": false,
+   "gold_mkt_usd_bn": 0.6,
+   "total_gold_mkt": 66.6,
+   "total_ex_gold": 66.0,
+   "gold_rank": 30
+  },
+  {
    "iso3": "HKG",
    "name": "홍콩",
    "gold_usd_bn": 0.3,
@@ -391,7 +404,7 @@
    "gold_mkt_usd_bn": 0.3,
    "total_gold_mkt": 432.9,
    "total_ex_gold": 432.6,
-   "gold_rank": 30
+   "gold_rank": 31
   },
   {
    "iso3": "CHL",
@@ -404,7 +417,7 @@
    "gold_mkt_usd_bn": 0.0,
    "total_gold_mkt": 52.1,
    "total_ex_gold": 52.1,
-   "gold_rank": 31
+   "gold_rank": 32
   }
  ]
 }
